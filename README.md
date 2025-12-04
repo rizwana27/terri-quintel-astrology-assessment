@@ -190,3 +190,17 @@ The implementation is structured to be straightforward to test:
   - Full user flows for:
     - Viewing charts in Task 1
     - Submitting and viewing calculated charts in Task 2
+## TASK 1 Output Screenshot-
+<img width="1919" height="867" alt="image" src="https://github.com/user-attachments/assets/396c7f5e-b2e0-4897-ad15-68b4c339064f" />
+
+## TASK 2 Output Screenshot-
+<img width="1546" height="851" alt="image" src="https://github.com/user-attachments/assets/1bd939b5-8ce3-48f9-ad1c-5a8ea949780c" />
+
+Looking forward to hearing next steps in the hiring process.
+
+Thank you.
+
+Best Regards,
+SHaik Rizwana.
+
+
